@@ -13,8 +13,8 @@ industrial hardware, ELD/GPS systems, and field technology support.
 
 | # | Project | Concepts | Status |
 |---|---------|----------|--------|
-| 1 | [Motor Start/Stop Seal-In Circuit](link) | NO/NC Contacts, Output Coils, Latching Logic | ✅ Complete |
-| 2 | [Traffic Light Sequence Controller](link) | TON Timers, SET/RESET Coils, State Machine | ✅ Complete |
+| 1 | [Motor Start/Stop Seal-In Circuit](https://github.com/Jorge-PLC-Automation/PLC-Project-01-Motor-Start-Stop) | NO/NC Contacts, Output Coils, Latching Logic | ✅ Complete |
+| 2 | [Traffic Light Sequence Controller](https://github.com/Jorge-PLC-Automation/PLC-Project-02-Traffic-Light-Controller) | TON Timers, SET/RESET Coils, State Machine | ✅ Complete |
 | 3 | Conveyor Belt with Sensors | Digital I/O, E-Stop Safety, Sensor Logic | 🔄 In Progress |
 | 4 | Counting & Sorting System | CTU/CTD Counters, Compare Instructions | 🔲 Upcoming |
 | 5 | Tank Level Control (PID) | Analog I/O, PID Function Block, Setpoints | 🔲 Upcoming |
